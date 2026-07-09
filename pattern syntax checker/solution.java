@@ -16,7 +16,6 @@ public class pattern_syntax_checker
 				System.out.println("Invalid");	
 				testCases--;
 			}
-
 		}
 		in.close();
 	}
